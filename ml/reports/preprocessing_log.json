@@ -1,0 +1,21 @@
+{
+  "source_file_md5": "b79742999c16778a4838b5424ff223c9",
+  "records_in_original_csv": 8675,
+  "records_kept": 8675,
+  "records_removed": 0,
+  "step1_posts_seen": 422845,
+  "step2_urls_removed": 28578,
+  "step2_records_with_urls": 5556,
+  "step3_mbti_mentions_masked": 124546,
+  "step3_records_with_mentions": 8316,
+  "step3_mentions_of_own_type": 46700,
+  "step5_empty_posts_dropped": 12472,
+  "posts_kept_total": 410373,
+  "records_with_zero_clean_words": 0,
+  "records_under_50_clean_words": 6,
+  "records_under_200_clean_words": 28,
+  "mean_words_raw_whitespace_split": 1226.2,
+  "mean_words_after_cleaning": 1255.2,
+  "min_words_after_cleaning": 4,
+  "max_words_after_cleaning": 1908
+}

@@ -1,0 +1,42 @@
+{
+  "held_out_test_record_first_200_words": {
+    "true_label": "INFP",
+    "default_model_result": {
+      "predicted_type": "ESFP",
+      "confidence": 0.1757,
+      "model": "Random Forest",
+      "feature_set": "A",
+      "word_count": 200,
+      "warnings": []
+    },
+    "top3_default": {
+      "ESFP": 0.1757,
+      "ESTJ": 0.106,
+      "ISFJ": 0.0981
+    },
+    "rf_B_result": {
+      "predicted_type": "ESTJ",
+      "confidence": 0.1467
+    }
+  },
+  "manual_test_input_NOT_in_training_data": {
+    "true_label": null,
+    "default_model_result": {
+      "predicted_type": "ESFJ",
+      "confidence": 0.1289,
+      "model": "Random Forest",
+      "feature_set": "A",
+      "word_count": 163,
+      "warnings": []
+    },
+    "top3_default": {
+      "ESFJ": 0.1289,
+      "ISTP": 0.0969,
+      "ESTP": 0.0748
+    },
+    "rf_B_result": {
+      "predicted_type": "ESTJ",
+      "confidence": 0.1072
+    }
+  }
+}

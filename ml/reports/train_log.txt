@@ -1,0 +1,72 @@
+06:38:49 Loaded mbti_1.csv: 8675 rows, MD5 b79742999c16778a4838b5424ff223c9
+06:39:21 preprocessing | source_file_md5 = b79742999c16778a4838b5424ff223c9
+06:39:21 preprocessing | records_in_original_csv = 8675
+06:39:21 preprocessing | records_kept = 8675
+06:39:21 preprocessing | records_removed = 0
+06:39:21 preprocessing | step1_posts_seen = 422845
+06:39:21 preprocessing | step2_urls_removed = 28578
+06:39:21 preprocessing | step2_records_with_urls = 5556
+06:39:21 preprocessing | step3_mbti_mentions_masked = 124546
+06:39:21 preprocessing | step3_records_with_mentions = 8316
+06:39:21 preprocessing | step3_mentions_of_own_type = 46700
+06:39:21 preprocessing | step5_empty_posts_dropped = 12472
+06:39:21 preprocessing | posts_kept_total = 410373
+06:39:21 preprocessing | records_with_zero_clean_words = 0
+06:39:21 preprocessing | records_under_50_clean_words = 6
+06:39:21 preprocessing | records_under_200_clean_words = 28
+06:39:21 preprocessing | mean_words_raw_whitespace_split = 1226.2
+06:39:21 preprocessing | mean_words_after_cleaning = 1255.2
+06:39:21 preprocessing | min_words_after_cleaning = 4
+06:39:21 preprocessing | max_words_after_cleaning = 1908
+06:39:21 Feature table: 8675 rows x 26 features (saved to reports/features_full.csv)
+06:39:21 Split: train=6940 test=1735 (stratified, seed=42)
+06:39:22 logreg_A   CV(train only): acc=0.1120±0.0080 macroF1=0.0868±0.0075
+06:39:45 rf_A       CV(train only): acc=0.1839±0.0065 macroF1=0.1099±0.0070
+06:39:46 logreg_B   CV(train only): acc=0.1141±0.0080 macroF1=0.0867±0.0064
+06:40:05 rf_B       CV(train only): acc=0.1879±0.0096 macroF1=0.1037±0.0105
+06:40:05 Default model for predict.py (best CV macro-F1 on train): rf_A
+06:40:09 200-word slices: 1735 test records, mean words=199.8, records with <200 words=7 (they keep all the words they have)
+06:40:14 
+# Evaluation results (measured by ml/train.py)
+
+Train records: 6940, test records: 1735, seed 42.
+
+## Cross-validation on the training set only (5-fold)
+
+| Model | Feature set | CV accuracy | CV macro F1 |
+|---|---|---|---|
+| Logistic Regression | A | 0.112 ± 0.008 | 0.087 ± 0.008 |
+| Random Forest | A | 0.184 ± 0.006 | 0.110 ± 0.007 |
+| Logistic Regression | B | 0.114 ± 0.008 | 0.087 ± 0.006 |
+| Random Forest | B | 0.188 ± 0.010 | 0.104 ± 0.011 |
+
+## Held-out evaluation: test_full
+
+| Model | Feature set | Accuracy | Macro F1 | Macro precision | Macro recall |
+|---|---|---|---|---|---|
+| Majority-class baseline | - | 0.211 | 0.022 | 0.013 | 0.062 |
+| Logistic Regression | A | 0.130 | 0.103 | 0.133 | 0.141 |
+| Random Forest | A | 0.174 | 0.102 | 0.104 | 0.115 |
+| Logistic Regression | B | 0.122 | 0.096 | 0.125 | 0.129 |
+| Random Forest | B | 0.179 | 0.108 | 0.108 | 0.121 |
+
+## Held-out evaluation: test_slice200
+
+| Model | Feature set | Accuracy | Macro F1 | Macro precision | Macro recall |
+|---|---|---|---|---|---|
+| Majority-class baseline | - | 0.211 | 0.022 | 0.013 | 0.062 |
+| Logistic Regression | A | 0.042 | 0.036 | 0.142 | 0.077 |
+| Random Forest | A | 0.054 | 0.035 | 0.068 | 0.086 |
+| Logistic Regression | B | 0.074 | 0.057 | 0.092 | 0.071 |
+| Random Forest | B | 0.112 | 0.078 | 0.101 | 0.105 |
+
+## Held-out evaluation: test_slice200_single_block
+
+| Model | Feature set | Accuracy | Macro F1 | Macro precision | Macro recall |
+|---|---|---|---|---|---|
+| Majority-class baseline | - | 0.211 | 0.022 | 0.013 | 0.062 |
+| Logistic Regression | A | 0.080 | 0.012 | 0.012 | 0.062 |
+| Random Forest | A | 0.043 | 0.039 | 0.104 | 0.101 |
+| Logistic Regression | B | 0.017 | 0.011 | 0.019 | 0.076 |
+| Random Forest | B | 0.059 | 0.055 | 0.108 | 0.071 |
+06:40:14 Original CSV unchanged (MD5 before == after == b79742999c16778a4838b5424ff223c9). Done in 86s.

@@ -1,0 +1,43 @@
+{
+  "rows_used": "training rows only",
+  "word_count_equals_200_share": 0.9969740634005764,
+  "word_count_unique_values": 21,
+  "sentence_count_x_avg_sentence_length_equals_word_count_max_abs_diff": 2.842170943040401e-14,
+  "corr_char_count_avg_word_length": 0.7936299363308462,
+  "char_count_mean": 1090.085014409222,
+  "char_count_std": 61.66890876084213,
+  "post_count_unique_values": [
+    1.0
+  ],
+  "url_count_share_of_records_with_urls": 0.288328530259366,
+  "excluded": [
+    "post_count",
+    "avg_words_per_post",
+    "url_per_post",
+    "word_count",
+    "sentence_count",
+    "char_count"
+  ],
+  "retained": [
+    "avg_word_length",
+    "avg_sentence_length",
+    "type_token_ratio",
+    "question_marks",
+    "exclamation_marks",
+    "commas",
+    "ellipses",
+    "quotes",
+    "parentheses",
+    "first_person",
+    "second_person",
+    "third_person",
+    "we_pronouns",
+    "uppercase_word_ratio",
+    "capitalized_ratio",
+    "digit_ratio",
+    "emoticon_rate",
+    "hedging_rate",
+    "negation_rate",
+    "url_count"
+  ]
+}

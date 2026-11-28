@@ -1,0 +1,40 @@
+{
+  "held_out_test_record_first_200_words": {
+    "true_label": "INFP",
+    "rf_C": {
+      "predicted_type": "ISFP",
+      "confidence": 0.1163,
+      "word_count": 200,
+      "warnings": []
+    },
+    "rf_C_top3": {
+      "ISFP": 0.1163,
+      "INFP": 0.1159,
+      "ENFP": 0.1111
+    },
+    "logreg_C": {
+      "predicted_type": "ENFJ",
+      "confidence": 0.192
+    }
+  },
+  "manual_test_input_NOT_in_training_data": {
+    "true_label": null,
+    "rf_C": {
+      "predicted_type": "ISTP",
+      "confidence": 0.1197,
+      "word_count": 163,
+      "warnings": [
+        "This model was trained on 200-word texts; shorter texts are less reliable."
+      ]
+    },
+    "rf_C_top3": {
+      "ISTP": 0.1197,
+      "INFP": 0.101,
+      "ENFP": 0.0873
+    },
+    "logreg_C": {
+      "predicted_type": "ISTP",
+      "confidence": 0.1202
+    }
+  }
+}
